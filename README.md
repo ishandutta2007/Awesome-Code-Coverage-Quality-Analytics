@@ -111,6 +111,7 @@ The global static code analysis and code quality analytics market is valued betw
 
 ### 🔧 Specialized Ecosystem Utilities
 
+- **[CodeCoverageServer](https://github.com/cx-z/CodeCoverageServer)** — Self-hosted coverage analysis server for iOS (LLVM) and Android (JaCoCo), with Build/Run management, Git diff coverage, Web reports and GitLab merge request integration (Apache-2.0).
 - **[codecov-python](https://github.com/codecov/codecov-python)** — Official Python report uploader for Codecov (Apache-2.0).
 - **[jacoco-badge-generator](https://github.com/cicirello/jacoco-badge-generator)** — Lightweight GitHub Action for creating JaCoCo test coverage badges and PR status checks without paid infrastructure (MIT).
 - **[go-test-coverage](https://github.com/vladopajic/go-test-coverage)** — Compact CLI tool for enforcing test coverage threshold gates in Go CI/CD workflows (MIT).
